@@ -14,7 +14,7 @@ Looking for full-time **Software Engineer / Full Stack Developer** roles from 20
 | Project | What it is | Stack |
 |---|---|---|
 | [ShopSphere](https://github.com/udsingh2024/ShopSphere) · [Live](https://shop-sphere-black-iota.vercel.app) | Real-time e-commerce platform with AI visual search, live cart sync and Razorpay checkout. IBM internship project. | React 19, TypeScript, Express, MongoDB, Socket.IO, Vitest, Playwright |
-| [XpertAdviceHub](https://github.com/udsingh2024/XpertAdviceHub-showcase) | Role-based service marketplace with Customer, Expert, Admin and Super Admin dashboards. Final year project. | MongoDB, Express, React, Node.js, JWT |
+| [XpertAdviceHub](https://github.com/udsingh2024/XpertAdviceHub-showcase) · [Live](https://xpertadvicehub.vercel.app) | Role-based service marketplace with Customer, Expert, Admin and Super Admin dashboards. Final year project. | MongoDB, Express, React, Node.js, JWT |
 | [EcoIntellect / SwachhaNet](https://github.com/udsingh2024/EcoIntellect-SwachhaNet) | AI waste classification and management platform for Indian cities. Hackathon 4.0 (SRMS) team project. | Next.js, Node.js, MongoDB, Redis, Python FastAPI, PyTorch, Docker |
 | [Virtual Assistant](https://github.com/udsingh2024/Virtual-Assistant) | Voice-controlled AI assistant with a custom avatar, powered by Gemini. | React, Node.js, Express, MongoDB, Gemini API, Cloudinary |
 | [Spotify Backend](https://github.com/udsingh2024/spotify-backend) | Music streaming REST API with user and artist roles, albums and track uploads. | Node.js, Express, MongoDB, JWT, ImageKit |
